@@ -1,4 +1,4 @@
-	@startuml
+`	@startuml
 
 	title Assignment 4 Classes
 
@@ -118,4 +118,4 @@
 	  BinarySearchTree <|-up- A4BinarySearchTree: Inheritance
 	  AvlBinaryTree <|-up- A4AvlTree:Inheritance
 
-	@enduml
+	@enduml`
